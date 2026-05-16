@@ -57,11 +57,10 @@ DigitalWalletSystem
 
 ## Sample Users
 
-| Username | Password | Wallet_balance | PIN |
-|----------|----------|-----|
+| Username | Password | Wallet Balance | PIN |
+|----------|----------|----------------|-----|
 | keerthi | 1234 | 5000 | 1111 |
-| rahul | abcd | 3000| 2222 |
-
+| rahul | abcd | 3000 | 2222 |
 ---
 
 ## How to Run the Project
